@@ -6,3 +6,7 @@ Jag ska göra en sida som är en e-sport nyhetssida där man kan se det senaste 
 * Turneringar
 * Bildgalleri
 * Statistik
+# Domskript
+Jag kommer använda Javascript för att göra en meny och animera mina knappar med css-transitions.
+# Bildbehandling
+Jag kommer använda mig av lagermasker, kombinera mina bilder och spritesheet för mina ikoner.
