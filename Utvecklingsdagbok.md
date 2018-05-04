@@ -24,4 +24,18 @@ Jag lärde mig helt hur man ska använda stasis och även sass som jag var lite 
 
 ## Vad ska du göra nästa gång?
 
-Göra en logo till min sida och fortsätta med sidan d.v.s. lägga till resterande element och förhoppningsvis blir klar med huvudsidan. 
+Göra en logo till min sida och fortsätta med sidan d.v.s. lägga till resterande element och förhoppningsvis blir klar med huvudsidan.
+
+# 2018-05-04
+
+## Vad har jag gjort idag?
+
+Jag la till ett navigationssytem och påbörjade en logga.
+
+## Vad har du lärt dig/vad var svårt?
+
+Jag lärde mig att använda photoshop smidigare.
+
+## Vad ska du göra nästa gång?
+
+Bli klar med huvudsidan och loggan.
