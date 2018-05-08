@@ -40,7 +40,7 @@ Jag lärde mig att använda photoshop smidigare.
 
 Bli klar med huvudsidan och loggan.
 
-# 2018-05-04
+# 2018-05-08
 
 ## Vad har jag gjort idag?
 
