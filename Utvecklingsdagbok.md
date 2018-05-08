@@ -39,3 +39,17 @@ Jag lärde mig att använda photoshop smidigare.
 ## Vad ska du göra nästa gång?
 
 Bli klar med huvudsidan och loggan.
+
+# 2018-05-04
+
+## Vad har jag gjort idag?
+
+Jag påbörjade de resterande sakerna på sidan.
+
+## Vad har du lärt dig/vad var svårt?
+
+Jag lärde mig att man behövde lägga till yield i layouten för att saker skulle läggas till i html med stasis.
+
+## Vad ska du göra nästa gång?
+
+Lägga in bilder på sidan och bli klar med min meny.
