@@ -53,3 +53,17 @@ Jag lärde mig att man behövde lägga till yield i layouten för att saker skul
 ## Vad ska du göra nästa gång?
 
 Lägga in bilder på sidan och bli klar med min meny.
+
+# 2018-05-18
+
+## Vad har jag gjort idag?
+
+Jag gjorde klart main delen av huvudsidan och gjorde mycket på matcher sidan.
+
+## Vad har du lärt dig/vad var svårt?
+
+Det var inget som var svårt idag utan jag gjorde för det mesta samma saker så inga nya tekniker användes.
+
+## Vad ska du göra nästa gång?
+
+Bli klar med matcher sidan och påbörja resultat sidan.
