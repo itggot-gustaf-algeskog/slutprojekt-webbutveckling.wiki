@@ -67,3 +67,17 @@ Det var inget som var svårt idag utan jag gjorde för det mesta samma saker så
 ## Vad ska du göra nästa gång?
 
 Bli klar med matcher sidan och påbörja resultat sidan.
+
+# 2018-05-21
+
+## Vad har jag gjort idag?
+
+Gjorde klart matcher sidan och påbörjade resultat sidan
+
+## Vad har du lärt dig/vad var svårt?
+
+Som senast var det inget direkt som var svårt utan just nu gör jag grunden för alla sidor som jag sen kommer designa.
+
+## Vad ska du göra nästa gång?
+
+Bli klar med resultat sidan och påbörja turneringar sidan.
