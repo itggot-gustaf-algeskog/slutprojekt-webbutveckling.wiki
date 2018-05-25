@@ -95,3 +95,17 @@ Jag lärde mig använda Javascript och lyckades få till en bra meny knapp.
 ## Vad ska du göra nästa gång?
 
 Desktop anpassa mina delsidor.
+
+# 2018-05-25
+
+## Vad har jag gjort idag?
+
+Blev klar med hela sidan.
+
+## Vad har du lärt dig/vad var svårt?
+
+Att använda spritesheets.
+
+## Vad ska du göra nästa gång?
+
+-
