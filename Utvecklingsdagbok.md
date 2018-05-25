@@ -81,3 +81,17 @@ Som senast var det inget direkt som var svårt utan just nu gör jag grunden fö
 ## Vad ska du göra nästa gång?
 
 Bli klar med resultat sidan och påbörja turneringar sidan.
+
+# 2018-05-24
+
+## Vad har jag gjort idag?
+
+Gjorde klart alla delsidor.
+
+## Vad har du lärt dig/vad var svårt?
+
+Jag lärde mig använda Javascript och lyckades få till en bra meny knapp.
+
+## Vad ska du göra nästa gång?
+
+Desktop anpassa mina delsidor.
